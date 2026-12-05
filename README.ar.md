@@ -40,7 +40,7 @@ bidi('الملف (report.pdf) جاهز');
 jsDelivr يقدّم المستودع مباشرة، بلا استنساخ:
 
 ```js
-import ' https://cdn.jsdelivr.net/gh/gamal215/ittijah@main/src/index.mjs';
+import * as lib from 'https://cdn.jsdelivr.net/gh/gamal215/ittijah@main/src/index.mjs';
 ```
 
 ## الترخيص
