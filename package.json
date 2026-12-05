@@ -1,0 +1,14 @@
+{
+  "name": "ittijah",
+  "version": "1.0.0",
+  "description": "اتجاه — bidi-safe text for Arabic UIs: isolate the phone numbers, URLs, versions and Latin words inside Arabic so they stop flipping to the wrong end of the line. Zero dependencies.",
+  "type": "module",
+  "main": "src/index.mjs",
+  "exports": { ".": "./src/index.mjs" },
+  "files": ["src", "README.md", "README.ar.md", "LICENSE"],
+  "scripts": { "test": "node --test test/*.test.mjs" },
+  "keywords": ["arabic", "bidi", "rtl", "unicode", "i18n", "l10n", "text-direction", "isolate", "arabic-ui"],
+  "author": "Gamal Ayman",
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}
