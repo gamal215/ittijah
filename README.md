@@ -1,5 +1,7 @@
 # Ittijah · اتجاه
 
+> Part of a set of small, dependency-free Arabic tools: **[أدوات عربية](https://gamal215.github.io/arabic-tools/)**.
+
 **Bidi-safe text for Arabic UIs.** Put a phone number, a URL, a version or a Latin word inside Arabic and it can jump to the wrong end of the line, or drag the punctuation with it: `+` ends up after the digits, brackets close on the wrong side, `v1.2.0` splits. The fix is a pair of invisible Unicode isolate characters around the left-to-right run. This package inserts them, and only where they are needed.
 
 Zero dependencies. Node 18 or newer. 19 tests.
