@@ -35,6 +35,14 @@ bidi('الملف (report.pdf) جاهز');
 - **لا يضيف `LRM` و`RLM`**؛ متاحان في `C` لمن يحتاجهما.
 - **ليس كاسر سطور.**
 
+## من CDN بدون npm
+
+jsDelivr يقدّم المستودع مباشرة، بلا استنساخ:
+
+```js
+import ' https://cdn.jsdelivr.net/gh/gamal215/ittijah@main/src/index.mjs';
+```
+
 ## الترخيص
 
 MIT. حقوق النشر © ٢٠٢٦ جمال أيمن. راجع `LICENSE`.
