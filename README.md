@@ -9,8 +9,8 @@ Zero dependencies. Node 18 or newer. 19 tests.
 ```js
 import { bidi } from 'ittijah';
 
-bidi('اتصل على +201090201513 الآن');
-// 'اتصل على ⁨+201090201513⁩ الآن'   (⁨ and ⁩ are U+2068 and U+2069)
+bidi('اتصل على +201000000000 الآن');
+// 'اتصل على ⁨+201000000000⁩ الآن'   (⁨ and ⁩ are U+2068 and U+2069)
 
 bidi('الملف (report.pdf) جاهز');
 // 'الملف (⁨report.pdf⁩) جاهز'      brackets stay where the reader expects them
@@ -24,7 +24,7 @@ Arabic is right to left. A Latin word, a phone number or a URL inside it is left
 
 | What you write | What renders |
 | --- | --- |
-| `اتصل على +201090201513` | the `+` jumps to the far side of the number |
+| `اتصل على +201000000000` | the `+` jumps to the far side of the number |
 | `الملف (report.pdf)` | the bracket pairs mirror into the wrong places |
 | `الإصدار v1.2.0 متاح` | the version can split and reorder around the dot |
 | `الساعة 10:30` | the colon can travel |

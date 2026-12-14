@@ -44,7 +44,7 @@ test('text already isolated is not wrapped twice', () => {
 });
 
 test('the pass is idempotent', () => {
-  for (const s of ['اتصل على +201090201513 الآن', 'افتح https://example.com ثم', 'النسخة v1.2.0 متاحة']) {
+  for (const s of ['اتصل على +201000000000 الآن', 'افتح https://example.com ثم', 'النسخة v1.2.0 متاحة']) {
     assert.equal(bidi(bidi(s)), bidi(s));
   }
 });
@@ -52,7 +52,7 @@ test('the pass is idempotent', () => {
 // Then the cases it exists for.
 
 test('a phone number inside Arabic is isolated whole, sign included', () => {
-  assert.equal(bidi('اتصل على +201090201513 الآن'), `اتصل على ${F}+201090201513${P} الآن`);
+  assert.equal(bidi('اتصل على +201000000000 الآن'), `اتصل على ${F}+201000000000${P} الآن`);
 });
 
 test('a URL is one isolate, question mark and all', () => {
